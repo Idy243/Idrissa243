@@ -1,0 +1,228 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #F4F4F4;
+  color: #0A1F44;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background-color: #0A1F44;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 0;
+}
+nav a {
+  color: #D72638;
+  text-decoration: none;
+  font-weight: bold;
+}
+.profile-img {
+  width: 200px;
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto;
+}
+.slogan {
+  font-style: italic;
+  color: #F4F4F4;
+}
+.project-card:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
+.project-card {
+  background-color: #ffffff;
+  border: 2px solid #D72638;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 80%;
+  max-width: 600px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  font-weight: bold;
+  color: #0A1F44;
+  text-align: center;
+}
+.project-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+.skill {
+  margin: 20px auto;
+  max-width: 600px;
+  font-weight: bold;
+}
+
+.skill label {
+  display: block;
+  margin-bottom: 5px;
+  color: #0A1F44;
+}
+
+.progress {
+  background-color: #eee;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 25px;
+}
+
+.bar {
+  background-color: #D72638;
+  height: 100%;
+  color: white;
+  text-align: right;
+  padding-right: 10px;
+  line-height: 25px;
+  font-size: 14px;
+  border-radius: 20px 0 0 20px;
+  transition: width 0.5s ease-in-out;
+}
+/* Style général */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #F4F4F4;
+  color: #0A1F44;
+  margin: 0;
+  padding: 0;
+}
+
+/* En-tête */
+header {
+  background-color: #0A1F44;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Navigation */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+  background-color: #eee;
+}
+nav a {
+  color: #D72638;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Pied de page */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #eee;
+  color: #333;
+}
+
+/* Section compétences */
+.skill {
+  margin: 20px auto;
+  max-width: 600px;
+  font-weight: bold;
+}
+
+.skill label {
+  display: block;
+  margin-bottom: 5px;
+  color: #0A1F44;
+}
+
+.progress {
+  background-color: #eee;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 25px;
+  margin-bottom: 15px;
+}
+
+.bar {
+  background-color: #D72638;
+  height: 100%;
+  color: white;
+  text-align: right;
+  padding-right: 10px;
+  line-height: 25px;
+  font-size: 14px;
+  border-radius: 20px 0 0 20px;
+  transition: width 0.5s ease-in-out;
+}
+/* Formulaire animé */
+.animated-form {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1s ease-in-out;
+}
+
+.animated-form input,
+.animated-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.animated-form input:focus,
+.animated-form textarea:focus {
+  border-color: #D72638;
+  outline: none;
+}
+
+.animated-form button {
+  background-color: #D72638;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.animated-form button:hover {
+  background-color: #a81c2c;
+  transform: scale(1.05);
+}
+
+#confirmation {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Animation d’entrée */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.project-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(215, 38, 56, 0.3);
+}
